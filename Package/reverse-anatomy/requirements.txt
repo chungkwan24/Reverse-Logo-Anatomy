@@ -1,0 +1,7 @@
+opencv-python-headless
+numpy
+scipy
+shapely
+scikit-image
+resvg-py  # preferred cross-platform SVG->PNG renderer (works on Windows without Cairo)
+# cairosvg  # optional fallback if native Cairo is installed
