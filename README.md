@@ -4,8 +4,6 @@ A skill for rebuilding a logo from a sketch, a photograph or a finished mark. Yo
 
 [Download reverse-anatomy.skill](https://github.com/chungkwan24/Reverse-Logo-Anatomy/releases/download/v1.0.0/reverse-anatomy.skill) · [Skill folder](Package/reverse-anatomy/) · [Method](Package/reverse-anatomy/SKILL.md)
 
-从手绘草图、照片或现有标志出发，用圆、直线和布尔运算重画，保留原稿的造型意图，交付矢量标志和分层构造图。可以直接说「帮我做 logo 解剖」「手绘 logo 矢量化」或「用圆和布尔运算重画，画出构造图」。
-
 ![Threefold construction showing the repeated sector and its axes](docs/images/gt_05_rotational_construction.png)
 
 ## What to keep
